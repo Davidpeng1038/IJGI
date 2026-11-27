@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: software
+title: "Reproduction code and data for: Spatial transferability of railway station-area housing price models (IJGI manuscript ijgi-4681472)"
+authors:
+  - family-names: "Peng"
+    given-names: "Shih-Che"
+    affiliation: "Department of Computer Science and Engineering, Tatung University, Taipei, Taiwan"
+    email: "d11406004@o365.ttu.edu.tw"
+    orcid: "https://orcid.org/0009-0003-9048-0959"
+version: "1.0.0"
+date-released: "2026-11-27"
+license: MIT
+repository-code: "https://github.com/Davidpeng1038/IJGI"
+# doi: "10.5281/zenodo.XXXXXXX"   # 取得 Concept DOI 後取消註解並填入
+keywords:
+  - spatial transferability
+  - housing price
+  - railway station area
+  - LightGBM
+  - hedonic pricing
+  - node-place model
+  - MGWR
+  - Taiwan

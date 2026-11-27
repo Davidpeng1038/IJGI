@@ -1,0 +1,26 @@
+{
+  "title": "Reproduction code and data for: Spatial transferability of railway station-area housing price models (IJGI manuscript ijgi-4681472)",
+  "upload_type": "software",
+  "description": "<p>Code, cleaned data and outputs that reproduce all tables (Tables 1–24) and figures (Figures 1–10) of the IJGI manuscript ijgi-4681472 on the spatial transferability of machine-learning and hedonic housing price models across 18 railway station areas in Taiwan. Run <code>python run_all.py</code> to regenerate all results.</p>",
+  "creators": [
+    {
+      "name": "Peng, Shih-Che",
+      "affiliation": "Department of Computer Science and Engineering, Tatung University, Taipei, Taiwan",
+      "orcid": "0009-0003-9048-0959"
+    }
+  ],
+  "keywords": [
+    "spatial transferability",
+    "housing price",
+    "railway station area",
+    "LightGBM",
+    "hedonic pricing",
+    "node-place model",
+    "MGWR",
+    "Taiwan"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": []
+}
