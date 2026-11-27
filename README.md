@@ -1,8 +1,6 @@
 # 重現程式：鐵路站區房價模型的空間可轉移性（ijgi-4681472）
 
-<!-- DOI 徽章：取得 Zenodo Concept DOI 後取消註解並把 XXXXXXX 換成數字
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24583402.svg)](https://doi.org/10.5281/zenodo.24583402)
 
 依稿件章節順序產出所有表格（Table 1–24）與圖（Figure 1–10）。
 

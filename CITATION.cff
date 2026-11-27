@@ -12,7 +12,7 @@ version: "1.0.0"
 date-released: "2026-11-27"
 license: MIT
 repository-code: "https://github.com/Davidpeng1038/IJGI"
-# doi: "10.5281/zenodo.XXXXXXX"   # 取得 Concept DOI 後取消註解並填入
+doi: "10.5281/zenodo.24583402"
 keywords:
   - spatial transferability
   - housing price
