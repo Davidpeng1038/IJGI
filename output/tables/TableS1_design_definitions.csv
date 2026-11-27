@@ -1,0 +1,10 @@
+﻿Design key,Definition
+random,"KFold(5, shuffle, seed 42)"
+location,GroupKFold(5) on rounded coordinates
+block,GroupKFold(5) on 1-km TWD97 grid cells
+temporal,"train < final-20% date, test >= it"
+temporal_may2024,train < 2024-05-01
+rolling,"yearly origins 2018-2026, train on all earlier data"
+loco,leave one city/county out
+losao,leave one station area out
+losao_future,train on other areas before 2022-11-09; evaluate held-out area after it

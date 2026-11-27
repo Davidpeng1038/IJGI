@@ -1,0 +1,1 @@
+18 areas, LOSAO + future, mean station-level MAPE. Priors predict the new area's baseline from indicators estimated on the other 17 areas, combined with an F2 model on log price net of station FE.

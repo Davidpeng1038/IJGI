@@ -1,0 +1,1 @@
+Five hubs (n = 70,016); two seeds. First three columns pooled over the final 20% of the time span; LOSAO column = mean of per-hub results. Moran's I from location-level out-of-fold residuals, k = 8 nearest neighbours, 999 permutations. SL neighbours come only from the fold's training data and earlier months.

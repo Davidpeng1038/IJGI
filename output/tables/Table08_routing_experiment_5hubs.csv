@@ -1,0 +1,6 @@
+﻿Held-out area,"Commercial density, 500 m (per km²)","Training range, 500 m",Out of range?,Equivalent training area,Prediction change with equivalent area's values (%),Next-nearest training area,Prediction change with next-nearest area's values (%)
+Taipei,1988,113–1203,Yes,Banqiao,0.0,Taichung,42.91
+Nangang,494,113–1988,No,Zuoying,0.0,Taichung,5.7
+Banqiao,1203,113–1988,No,Zuoying,0.48,Nangang,2.05
+Taichung,113,494–1988,Yes,Nangang,0.0,Zuoying,2.98
+Zuoying,646,113–1988,No,Nangang,0.0,Taichung,0.78

@@ -1,0 +1,1 @@
+Drop in R² on the temporal holdout (final 20%) when the whole group is permuted; mean of five runs.

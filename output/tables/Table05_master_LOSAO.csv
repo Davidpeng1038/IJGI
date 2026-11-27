@@ -1,0 +1,7 @@
+﻿Sample,Validation design,MAE (NT$/m²),MAPE (%),Mean signed error (%),Mean absolute signed error (%),Station-level R²,"Pooled R², full period","Pooled R², final 20%"
+5 hubs,Random five-fold,"16,775",12.7,+4.2,4.2,0.78,0.91,0.88
+5 hubs,LOSAO,"76,427",41.7,−22.2,37.0,−1.52,−0.09,−0.16
+5 hubs,LOSAO + future,"94,449",41.0,−30.6,34.3,−2.38,−0.36,−0.36
+18 areas,Random five-fold,"12,360",13.0,+3.4,3.7,0.75,0.91,0.88
+18 areas,LOSAO,"47,358",36.8,+4.7,32.2,−0.80,0.08,−0.03
+18 areas,LOSAO + future,"55,759",33.9,−8.0,28.1,−1.14,−0.23,−0.25

@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn>=1.6
+statsmodels
+matplotlib
+lightgbm==4.7.0
+joblib
+openpyxl
+pyproj
+global-land-mask
+adjustText
+mgwr
+gpboost

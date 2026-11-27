@@ -1,0 +1,8 @@
+﻿Ablation setting,Random five-fold,Spatial-block five-fold,Temporal holdout,LOSAO,LOSAO + future
+Full features (F0),0.88 / 15.0%,0.76 / 20.6%,0.77 / 19.2%,−0.16 / 35.1%,−0.36 / 36.2%
+"− Station identifiers (city, district, station name)",0.87 / 15.1%,0.75 / 21.0%,0.77 / 18.8%,−2.16 / 115.5%,−1.80 / 104.6%
+− Commercial density,0.88 / 15.0%,0.76 / 20.5%,0.77 / 19.2%,0.21 / 32.1%,0.09 / 32.2%
+− Station-level variables (both groups above),0.60 / 29.9%,−0.30 / 62.6%,0.32 / 33.4%,−0.75 / 79.4%,−0.55 / 68.0%
+− Distance to station,0.84 / 16.7%,0.75 / 20.3%,0.73 / 19.9%,−0.14 / 34.1%,−0.35 / 34.8%
+− Transaction time,0.77 / 20.7%,0.56 / 26.2%,0.53 / 30.9%,−0.67 / 41.9%,−0.87 / 47.3%
+− Building attributes,0.79 / 20.8%,0.63 / 26.5%,0.70 / 24.1%,−0.28 / 38.0%,−0.47 / 41.5%

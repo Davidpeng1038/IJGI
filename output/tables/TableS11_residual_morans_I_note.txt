@@ -1,0 +1,1 @@
+Location-level mean out-of-fold residuals; k = 8 nearest neighbours (TWD97), row-standardized; 999 permutations.

@@ -1,0 +1,5 @@
+﻿Sample,Model,Random five-fold MAPE (%),LOSAO R²,LOSAO MAPE (%),LOSAO absolute level bias (%),MAE after oracle calibration (NT$/m²),Within-area ρ,Post-split MAPE: uncalibrated → level shift (k = 30)
+5 hubs,"Hedonic OLS (log, FE)",20.7,−1.93,53.8,49.4,"37,778",0.54,42.5 → 24.8
+5 hubs,LightGBM F0,12.7,−1.52,41.7,37.0,"32,952",0.6,41.0 → 24.9
+18 areas,"Hedonic OLS (log, FE)",19.5,−2.40,55.5,49.8,"24,616",0.69,49.5 → 21.4
+18 areas,LightGBM F0,13.0,−0.80,36.8,32.2,"21,736",0.73,33.9 → 21.3

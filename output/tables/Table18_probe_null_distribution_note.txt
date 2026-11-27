@@ -1,0 +1,1 @@
+Null |probe|: median 2.7%, 95th percentile 16.9%, max 17.3%. Probe vs post-split bias r = 0.972; direction agreement 89%; mean |difference| 11.5 pp. |LOSAO probe| > null 95th percentile in 15/18 areas. Median SD of 20 random 12-month probes 3.6 pp (range 0–10). 10-transaction probe direction agreement 83%.

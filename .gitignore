@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- IJGI reproduction project ---
+# regenerable caches (re-created by run_all.py)
+data/transactions_clean.pkl
+data/predictions/
+src/__pycache__/

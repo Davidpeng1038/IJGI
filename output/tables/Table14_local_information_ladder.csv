@@ -1,0 +1,11 @@
+﻿Type of local information,Local data required,Mean MAPE (%),Change relative to uncalibrated (pp)
+Uncalibrated (direct transfer of F0),None,33.9,–
+Price-free prior: node + place,"Station indicators, no prices",38.8,+4.9
+Price-free prior: node + place + metropolitan core,"Station and regional indicators, no prices",29.6,−4.3
+Local mean (k = 30),30 prices,27.7,−6.2
+Level shift (k = 30),30 prices,21.3,−12.7
+Weighted retraining (k = 10),10 prices,20.1,−13.9
+Weighted retraining (k = 30),30 prices,18.7,−15.3
+Weighted retraining (k = 100),100 prices,18.1,−15.8
+Weighted retraining (k = 300),300 prices (17 areas),17.8,−16.1
+"Pre-opening transactions, weighted retraining (Songzhu, k = 30 → 100)",30–100 pre-opening prices,37.9 → 30.2 → 24.4,Mean of the two Songzhu events only

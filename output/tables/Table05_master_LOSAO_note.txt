@@ -1,0 +1,1 @@
+Station-level metrics computed within each area then averaged. Mean signed error = mean of (pred − actual)/actual. LOSAO + future evaluated on transactions after 9 Nov 2022. Pooled R² after pooling all held-out predictions.

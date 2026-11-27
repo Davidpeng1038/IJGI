@@ -1,0 +1,1 @@
+Five hubs (n = 70,016). Each row removes the listed group from F0 and retrains; pooled R² / MAPE on the final 20% of the time span; predictions averaged over two seeds.

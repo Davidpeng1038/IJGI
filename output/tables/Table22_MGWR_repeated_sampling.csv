@@ -1,0 +1,13 @@
+﻿Indicator,Median [range] across draws,Share of locations negative: median [range],Share of locations significant (corrected): median [range]
+Bandwidth: intercept (neighbors),41 [32–135],–,–
+Bandwidth: distance to station,337 [35–1526],–,–
+Bandwidth: building age,687 [120–1488],–,–
+Bandwidth: log main building area,196 [42–1506],–,–
+In-sample R²,0.863 [0.821–0.876],–,–
+Unique locations per draw,1498 [1471–1538],–,–
+"Locations with significant distance coefficient, all hubs",11.0% [0.0–100.0%],–,–
+Within-hub median distance coefficient: Taipei,"-0.090 [-0.250, 0.046]",58% [0–100%],13% [0–100%]
+Within-hub median distance coefficient: Nangang,"-0.102 [-0.519, 0.032]",84% [0–100%],0% [0–100%]
+Within-hub median distance coefficient: Banqiao,"-0.098 [-0.309, 0.024]",89% [0–100%],12% [0–100%]
+Within-hub median distance coefficient: Taichung,"-0.136 [-0.298, -0.016]",100% [61–100%],7% [0–100%]
+Within-hub median distance coefficient: Zuoying,"-0.007 [-0.108, 0.744]",55% [0–100%],0% [0–100%]

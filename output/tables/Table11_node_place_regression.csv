@@ -1,0 +1,5 @@
+﻿Model,Node β (p),Place β (p),Metropolitan core β (p),R²,Adjusted R²
+Node only,0.425 (.003),–,–,0.443,0.408
+Place only,–,0.312 (.021),–,0.289,0.244
+Node + place,0.347 (.010),0.201 (.082),–,0.548,0.488
+Node + place + metropolitan core,0.068 (.449),0.082 (.241),1.033 (< .001),0.853,0.821

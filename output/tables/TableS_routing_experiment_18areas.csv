@@ -1,0 +1,19 @@
+﻿Held-out area,"Commercial density, 500 m (per km²)","Training range, 500 m",Out of range?,Equivalent training area,Prediction change with equivalent area's values (%),Next-nearest training area,Prediction change with next-nearest area's values (%)
+Taipei,1988,10–1458,Yes,Songshan,0.56,Banqiao,5.5
+Nangang,494,10–1988,No,Hualien,0.02,Yingge,0.11
+Banqiao,1203,10–1988,No,Keelung,0.18,Songshan,1.42
+Taichung,113,10–1988,No,Hsinchu,0.0,Miaoli,0.01
+Zuoying,646,10–1988,No,Yingge,0.05,Nangang,0.12
+Songshan,1458,10–1988,No,Banqiao,0.12,Keelung,0.85
+Songzhu,271,10–1988,No,Gangshan,0.09,Zuoying,0.1
+Kaohsiung,1016,10–1988,No,Keelung,0.69,Yilan,9.04
+Gangshan,452,10–1988,No,Zuoying,0.09,Pingtung,0.09
+Yingge,609,10–1988,No,Nangang,0.03,Hualien,0.04
+Hsinchu,194,10–1988,No,Tainan,0.01,Taichung,0.03
+Miaoli,10,46–1988,Yes,Taitung,0.0,Tainan,0.04
+Tainan,325,10–1988,No,Taitung,0.13,Miaoli,0.13
+Keelung,1182,10–1988,No,Banqiao,1.11,Songshan,3.83
+Yilan,812,10–1988,No,Pingtung,0.0,Kaohsiung,0.16
+Hualien,448,10–1988,No,Gangshan,0.03,Tainan,0.1
+Taitung,46,10–1988,No,Miaoli,0.0,Hsinchu,0.0
+Pingtung,786,10–1988,No,Yilan,0.0,Songzhu,0.12

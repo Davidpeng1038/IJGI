@@ -1,0 +1,7 @@
+﻿Validation design,Practical question answered,Typical application,Use in this study
+Random five-fold,Can the model fill in valuations in areas that already have many transactions?,Mass valuation in existing markets; data cleaning,Optimistic upper bound; benchmark
+Location-grouped / spatial-block five-fold,Can unseen buildings or blocks within the same station area be valued?,New developments within a station area,Size of the optimism caused by spatial autocorrelation
+Temporal holdout / rolling origin,Can past data predict future sales?,Periodic revaluation; AVM updates,Isolates temporal extrapolation
+Leave-one-city-out,Can the model be transferred to another city?,Extending a model across cities and counties,Coarser spatial extrapolation
+LOSAO,"Can the model be used in a new, unseen station area?",Planning of new hubs; development appraisal,Core design for spatial extrapolation
+LOSAO + future period,Can the model be deployed in a new station area at a future time?,Valuation after a new hub opens,Closest to deployment; used for calibration and the probe threshold

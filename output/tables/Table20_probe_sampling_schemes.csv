@@ -1,0 +1,4 @@
+﻿Sampling scheme,Pearson r with post-split bias,Mean absolute difference from post-split bias (pp),Taichung probe bias,False alarms and failing areas missed at τ = 20% (revised criterion)
+30 most recent,0.972,11.5,+30.2%,"3 false alarms (Taichung, Kaohsiung, Yilan); 1 missed (Zuoying)"
+30 at random from the last 12 months,0.983,11.9,+7.6%,0 false alarms (); 1 missed (Zuoying)
+"Most recent, at most 3 per location",0.979,12.1,+28.3%,"3 false alarms (Taichung, Kaohsiung, Yilan); 1 missed (Zuoying)"

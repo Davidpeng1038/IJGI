@@ -1,0 +1,1 @@
+F0, fixed hyperparameters, predictions averaged over seeds 0 and 1; five hubs (n = 70,016, re-implemented pipeline). Pooled metrics on transactions in the final 20% of the time span (from 9 Nov 2022) except the May-2024 holdout. Benchmark = training mean of each station area (overall training mean for unseen areas).

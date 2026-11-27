@@ -1,0 +1,1 @@
+LOO prediction: node+place MAE 0.363 log points (≈44%), r = 0.62; with metropolitan core MAE 0.207 (≈23%), r = 0.87. Node-only R² with reconstructed TRA ridership = 0.493. Spearman(place − node, baseline) = -0.05. Correlation of LOSAO bias with baseline gap r = 0.935 (p = 1.3e-08).

@@ -1,0 +1,1 @@
+Hedonic OLS: log unit price; year–quarter FE; log main area, log land area, floor and its square, rooms, living rooms, age and its square, parking, distance and its square; station FE under random CV and log commercial density (1000 m) under LOSAO; retransformed with exp(σ²/2). Calibration shifts the intercept by the mean log residual of 30 local transactions.

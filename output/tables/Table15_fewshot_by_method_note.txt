@@ -1,0 +1,1 @@
+18 areas; mean MAPE (%) / mean station-level R². Weight 10. At k = 300 the mean is over 17 areas. At k = 0 the local mean predicts the overall training mean.

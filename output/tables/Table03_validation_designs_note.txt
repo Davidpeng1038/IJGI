@@ -1,0 +1,1 @@
+AVM, automated valuation model; LOSAO, leave-one-station-area-out.

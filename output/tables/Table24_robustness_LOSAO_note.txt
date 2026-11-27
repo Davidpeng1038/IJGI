@@ -1,0 +1,1 @@
+F0, distance ≤ 10 km (main): pooled R² 0.08; F0, distance ≤ 5 km: pooled R² 0.13; F0, distance ≤ 3 km: pooled R² -0.04. Grouped SHAP share of rail variables in F0 + rail: 0.4%. Within 1.5 km: distance share 4.2%, station-level share 51.6%. Equal weighting sets each training area's weight to the reciprocal of its number of transactions.

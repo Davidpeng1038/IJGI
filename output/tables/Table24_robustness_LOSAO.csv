@@ -1,0 +1,13 @@
+﻿Sample,Specification,Transactions,Mean R²,Median R²,Mean MAPE (%),Mean absolute bias (%),Areas with R² ≤ 0
+18 areas,"F0, distance ≤ 10 km (main)","190,190",−0.80,−0.02,36.8,32.2,9/18
+18 areas,"F0, distance ≤ 5 km","179,098",−0.72,−0.05,36.2,31.3,10/18
+18 areas,"F0, distance ≤ 3 km","147,883",−0.93,0.00,37.3,32.9,9/18
+18 areas,"F0, Euclidean radius ≤ 0.8 km","28,729",−3.38,−0.36,40.7,36.5,10/18
+18 areas,"F0, Euclidean radius ≤ 1.5 km","68,244",−2.41,0.08,40.4,36.3,9/18
+18 areas,"F0, equal weight per area","190,190",−0.44,0.08,33.3,27.0,8/18
+18 areas,F0 + rail variables,"190,190",−0.72,0.05,36.2,31.5,8/18
+18 areas,F2 + rail variables,"190,190",−2.63,−0.04,43.8,39.0,9/18
+5 hubs,"F0, distance ≤ 10 km (main)","70,016",−1.52,−1.47,41.7,37.0,3/5
+5 hubs,"F0, Euclidean radius ≤ 0.8 km","12,611",−16.27,−4.05,105.7,104.5,5/5
+5 hubs,"F0, Euclidean radius ≤ 1.5 km","32,085",−17.51,−5.33,116.2,115.2,5/5
+5 hubs,"F0, equal weight per area","70,016",−1.56,−1.41,43.5,39.6,4/5

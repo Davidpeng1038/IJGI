@@ -1,0 +1,19 @@
+﻿Station area,Rail type,Municipality or county,Transactions,Mean unit price (NT$/m²),"Mean monthly ridership (thousand, 2023–2025)","Commercial density, 1000 m (per km²)",Baseline price FE (log)
+Taipei †,TRA + HSR + Metro,Taipei City,"4,330","281,397","5,420","1,545",+1.20
+Nangang †,TRA + HSR + Metro,Taipei City,"5,450","216,146","1,300",314,+0.87
+Banqiao †,TRA + HSR + Metro,New Taipei City,"27,977","140,598","2,042","1,091",+0.51
+Taichung †,TRA + HSR + Metro,Taichung City,"12,139","74,245","1,611",115,−0.24
+Zuoying †,TRA + HSR + Metro,Kaohsiung City,"20,120","74,743","1,664",354,−0.15
+Songshan,TRA + Metro,Taipei City,"2,505","290,389","1,135",913,+1.20
+Songzhu,TRA + Metro,Taichung City,"46,346","85,547",172,405,−0.02
+Kaohsiung,TRA + Metro,Kaohsiung City,"16,492","77,058",931,"1,187",−0.14
+Gangshan,TRA + Metro,Kaohsiung City,"2,416","59,447",178,391,−0.50
+Yingge,TRA (+ Metro 2026),New Taipei City,"7,156","78,536",534,339,−0.14
+Hsinchu,TRA + HSR,Hsinchu County,"29,802","100,095",837,129,+0.10
+Miaoli,TRA + HSR,Miaoli County,623,"62,334",161,14,−0.64
+Tainan,TRA + HSR,Tainan City,"4,725","83,148",623,92,−0.36
+Keelung,TRA only,Keelung City,298,"83,591",556,691,−0.04
+Yilan,TRA only,Yilan County,"2,484","72,595",257,688,−0.34
+Hualien,TRA only,Hualien County,"1,108","70,575",695,337,−0.31
+Taitung,TRA only,Taitung County,"1,447","55,723",351,22,−0.39
+Pingtung,TRA only,Pingtung County,"4,772","52,549",652,668,−0.60

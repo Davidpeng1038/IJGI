@@ -1,0 +1,1 @@
+n = 190,190. Log unit price on station FE × distance, year–quarter FE and building attributes; SE clustered by coordinates; % = (e^β − 1) × 100; n.s. = p ≥ .05. Five hubs: gradients {'Taipei': -6.8, 'Nangang': -1.8, 'Banqiao': -12.5, 'Taichung': -6.3, 'Zuoying': -0.4}; Wald test of equal slopes χ²(4) = 151.2, p = 1.1e-31.

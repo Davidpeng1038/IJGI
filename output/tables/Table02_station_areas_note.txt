@@ -1,0 +1,1 @@
+† five original hubs. Total n = 190,190. Ridership = sum of 2023–2025 monthly means of TRA, HSR and metro (metro at Yingge set to 0). Baseline FE = station fixed effect from log unit price on station FE, year–quarter FE, building attributes and distance, centered on the 18-area mean.

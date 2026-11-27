@@ -1,0 +1,9 @@
+﻿model,design,scope,I,p,n_locations
+LightGBM F0,random,All hubs,0.171,0.001,8507
+LightGBM F0,random,Taipei,0.079,0.001,757
+LightGBM F0,random,Nangang,0.212,0.001,914
+LightGBM F0,random,Banqiao,0.203,0.001,3606
+LightGBM F0,random,Taichung,0.194,0.001,646
+LightGBM F0,random,Zuoying,0.248,0.001,2584
+LightGBM F0,block,All hubs,0.369,0.001,8507
+Hedonic OLS,block,All hubs,0.417,0.001,8507

@@ -1,0 +1,1 @@
+10 stratified subsamples of 500 transactions per hub; repeated addresses kept once. Dependent variable: standardized log unit price net of year–quarter means; covariates standardized; adaptive bisquare kernel; TWD97 coordinates; significance with da Silva & Fotheringham (2016) corrected critical t-values.

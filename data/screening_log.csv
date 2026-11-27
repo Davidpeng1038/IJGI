@@ -1,0 +1,6 @@
+Step,Records remaining,Removed
+Raw residential transactions,192658,
+Transaction date Aug 2012 - May 2026,192283,375.0
+"Unit price >= NT$10,000/m2",192098,185.0
+Distance to station <= 10 km,190696,1402.0
+Main building area > 0,190190,506.0

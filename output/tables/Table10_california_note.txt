@@ -1,0 +1,1 @@
+20,640 block groups (1990 census); 12 k-means regions. F0 with income: earlier 1/12, revised 7/12; oracle MAE red. 13.1%; level shift k=30 27.1%; F0 without income: earlier 5/12, revised 8/12; oracle MAE red. 19.4%; level shift k=30 32.9%

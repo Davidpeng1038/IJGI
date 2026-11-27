@@ -1,0 +1,13 @@
+﻿Validation design,Target,R²,MAPE (%),Other
+Random five-fold (pooled),Nominal,0.913,11.9,–
+Random five-fold (pooled),Deflated,0.911,11.9,–
+Temporal holdout (pooled),Nominal,0.807,16.6,–
+Temporal holdout (pooled),Deflated (index carried forward),0.815,16.5,–
+Temporal holdout (pooled),Deflated (true index),0.813,16.6,–
+LOSAO (station-level mean),Nominal,−0.80,36.8,R² ≤ 0 in 9/18; mean absolute bias 32.2%
+LOSAO (station-level mean),Deflated,−1.36,40.8,R² ≤ 0 in 10/18; mean absolute bias 36.6%
+"LOSAO + future, uncalibrated",Nominal,−1.14,33.9,Mean signed error −8.0%
+"LOSAO + future, uncalibrated",Deflated (index carried forward),−1.64,37.1,Mean signed error −4.5%
+"LOSAO + future, uncalibrated",Deflated (true index),−1.48,35.7,Mean signed error −7.7%
+"LOSAO + future, weighted retraining (k = 30)",Nominal,0.24,18.7,Mean signed error −5.3%
+"LOSAO + future, weighted retraining (k = 30)",Deflated (index carried forward),0.22,19.1,Mean signed error −5.7%

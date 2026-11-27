@@ -1,0 +1,1 @@
+Positive differences = worse than weighted retraining; 95% CIs from a station-level bootstrap (2000 replicates). Mean bias of model relative to probe median (18 areas): +29%; GPBoost mean bias: -3%.

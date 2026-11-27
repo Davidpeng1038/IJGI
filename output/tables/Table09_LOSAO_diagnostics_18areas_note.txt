@@ -1,0 +1,1 @@
+Revised: |bias| ≥ 10% or relative MAPE ≥ 2 → 16/18 fail; earlier (R² ≤ 0 or MAPE ≥ training-mean benchmark) → 9/18. Means: R² -0.80, MAPE 36.8%. Median oracle MAE reduction 38%, median within-area ρ 0.75. Share of unit prices outside the training 1st–99th percentiles: Taipei 44.3%, Songshan 35.1%. η² of log unit price by station = 0.47.

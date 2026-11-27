@@ -1,0 +1,7 @@
+﻿held_out,median_nb_dist_km,main_source,nb_to_area_price_ratio
+Banqiao,4.626,Taipei,1.684
+Taipei,3.312,Banqiao,0.466
+Zuoying,157.919,Taichung,0.776
+Nangang,7.463,Taipei,1.354
+Taichung,127.716,Banqiao,1.073
+random five-fold,0.0,share < 5 m: 80%,

@@ -1,0 +1,1 @@
+All features kept unchanged except the three commercial-density values, replaced with those of a training area; change = mean absolute relative change in predictions. 0.00% means the model treats the held-out area as that training area.

@@ -1,0 +1,5 @@
+﻿Feature set,Random five-fold R² / MAPE,Spatial-block (0.2°) R² / MAPE,LORO pooled R² / MAPE,Mean (median) regional R²,Mean absolute level bias (%),"MAPE, uncalibrated → WR30 / WR100"
+F0 with income,0.772 / 20.9%,0.726 / 23.5%,0.570 / 25.4%,0.18 (0.39),15.3,28.0 → 24.3 / 22.6
+F0 without income,0.666 / 25.6%,0.621 / 28.1%,0.112 / 35.0%,-0.50 (0.12),24.6,36.5 → 27.5 / 25.8
+F2 with income,0.736 / 24.0%,0.705 / 25.5%,0.680 / 27.3%,–,–,–
+F2 without income,0.565 / 32.4%,0.547 / 33.3%,0.463 / 37.5%,–,–,–

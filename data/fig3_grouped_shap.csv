@@ -1,0 +1,33 @@
+sample,rep,group,grouped_share,individual_share
+5,F0,Station level,53.9512806787378,54.29537929003547
+5,F0,Transaction time,21.288897792553524,16.15613835494078
+5,F0,Distance to station,9.131959533747462,6.930241439298486
+5,F0,Building attributes,15.627861994961203,22.618240915725274
+5,F0 − commercial density,Station level,53.80987292845144,47.60691926524733
+5,F0 − commercial density,Transaction time,21.038972485617155,18.215223702037576
+5,F0 − commercial density,Distance to station,9.318049080012909,8.067425753564397
+5,F0 − commercial density,Building attributes,15.833105505918498,26.110431279150706
+5,F1 (no station identifiers),Station level,53.79686693519634,47.18376608112262
+5,F1 (no station identifiers),Transaction time,20.85641461882693,18.28695007901676
+5,F1 (no station identifiers),Distance to station,9.852317123639565,8.638533261608718
+5,F1 (no station identifiers),Building attributes,15.494401322337168,25.890750578251907
+5,Station name only,Station level,53.69247229074489,47.01458532945286
+5,Station name only,Transaction time,21.092894247096574,18.469510419548786
+5,Station name only,Distance to station,9.524026690680216,8.33949614210919
+5,Station name only,Building attributes,15.690606771478311,26.176408108889163
+18,F0,Station level,45.63110243663735,45.524331153578096
+18,F0,Transaction time,27.101000092617625,22.765072059463186
+18,F0,Distance to station,8.983055809171482,7.5458437737017094
+18,F0,Building attributes,18.284841661573548,24.16475301325702
+18,F0 − commercial density,Station level,45.53254795038062,43.565676606990436
+18,F0 − commercial density,Transaction time,27.155027445876495,23.582271899652223
+18,F0 − commercial density,Distance to station,9.046371324948117,7.856150715197989
+18,F0 − commercial density,Building attributes,18.266053278794754,24.995900778159335
+18,F1 (no station identifiers),Station level,45.445831297385766,44.834761175051014
+18,F1 (no station identifiers),Transaction time,26.867534614884228,22.540382327389995
+18,F1 (no station identifiers),Distance to station,9.319354248508633,7.818425129687919
+18,F1 (no station identifiers),Building attributes,18.367279839221375,24.80643136787108
+18,Station name only,Station level,45.234345839530114,40.73954738781316
+18,Station name only,Transaction time,27.22076013491126,24.515916542323367
+18,Station name only,Distance to station,9.10517152987439,8.200418512327008
+18,Station name only,Building attributes,18.439722495684222,26.544117557536467
