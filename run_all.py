@@ -29,6 +29,7 @@ SECTIONS = [
     ("4.8", "s4_8_spatial_baselines.py"),     # Table 21, Figure 9
     ("4.9", "s4_9_moran_mgwr.py"),            # Table 22, Figure 10
     ("4.10", "s4_10_robustness.py"),          # Tables 23-24
+    ("S", "s_supp_s15_s16.py"),               # Supplementary Tables S15-S16
 ]
 PACKAGES = {"numpy": "numpy", "pandas": "pandas", "scipy": "scipy", "sklearn": "scikit-learn",
             "statsmodels": "statsmodels", "matplotlib": "matplotlib", "lightgbm": "lightgbm",

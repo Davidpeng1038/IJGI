@@ -1,36 +1,39 @@
-# 重現結果與稿件數值比對
+# Comparison of Reproduced Results with Manuscript Values
 
-所有數值由本程式從 `raw/` 原始檔重新計算。整體結論方向全部一致；下列為主要數值差異，投稿前請決定要以程式結果更新稿件，或在程式中改回原始設定。
+All values were recomputed by this code from the raw files in `raw/`. The direction of every overall conclusion is the same; the main numerical differences are listed below. Before submission, please decide whether to update the manuscript with the code's results or to revert the code to the original settings.
 
-## 完全或幾乎一致
-| 項目 | 稿件 | 重現 |
+## Identical or Nearly Identical
+| Item | Manuscript | Reproduced |
 |---|---|---|
-| 清理後樣本 / 五樞紐樣本 | 190,190 / 70,016 | 190,190 / 70,016（各站區筆數、平均單價與 Table 2 完全相同） |
-| Table 2 運量、商業密度 | — | 完全相同 |
-| Table 2 基準 FE | Taipei +1.19 … Taitung −0.34 | +1.20 … −0.39（Taitung 外差 ≤ 0.05） |
-| Table 4 五樞紐 random / location / block / temporal / rolling | 0.88 / 0.85 / 0.75 / 0.77 / 0.84 | 0.88 / 0.85 / 0.76 / 0.77 / 0.84 |
-| Table 5 五樞紐 LOSAO MAPE / 站層 R² | 41.3% / −1.49 | 41.7% / −1.52 |
-| Table 6 消融（五樞紐） | 同表 | 差距多在 ±0.05 R² 內 |
-| Table 11 節點/場所迴歸 R² | 0.437 / 0.282 / 0.539 / 0.852 | 0.443 / 0.289 / 0.548 / 0.853 |
-| Table 12 梯度、Wald χ²(4) | 149.0 | 151.2 |
-| Table 15/16 校準（18 站區 WR30 / WR100 / WR300） | 18.6 / 18.1 / 17.8 | 18.7 / 18.1 / 17.8 |
-| Table 16 hedonic+local FE 差 | +1.9 [0.9, 2.8] | +1.8 [0.8, 2.7] |
-| Table 16 GPBoost（五樞紐） | 38.6 | 38.6 |
-| Table 20 Taichung 隨機 12 個月探針 | +8.0% | +7.6% |
-| Table 21 空間基線 | 同表 | 差距多在 ±0.02 R² 內 |
-| Table 23 random 名目/平減 R² | 0.913 / 0.911 | 0.913 / 0.911 |
+| Cleaned sample / five-hub sample | 190,190 / 70,016 | 190,190 / 70,016 (record count and mean unit price for each station area identical to Table 2) |
+| Table 2 ridership, commercial density | — | Identical |
+| Table 2 baseline FE | Taipei +1.19 … Taitung −0.34 | +1.20 … −0.39 (differences ≤ 0.05 except Taitung) |
+| Table 4 five hubs random / location / block / temporal / rolling | 0.88 / 0.85 / 0.75 / 0.77 / 0.84 | 0.88 / 0.85 / 0.76 / 0.77 / 0.84 |
+| Table 5 five-hub LOSAO MAPE / station-level R² | 41.3% / −1.49 | 41.7% / −1.52 |
+| Table 6 ablation (five hubs) | Same table | Differences mostly within ±0.05 R² |
+| Table 11 node/place regression R² | 0.437 / 0.282 / 0.539 / 0.852 | 0.443 / 0.289 / 0.548 / 0.853 |
+| Table 12 gradient, Wald χ²(4) | 149.0 | 151.2 |
+| Tables 15/16 calibration (18 station areas, WR30 / WR100 / WR300) | 18.6 / 18.1 / 17.8 | 18.7 / 18.1 / 17.8 |
+| Table 16 hedonic + local FE difference | +1.9 [0.9, 2.8] | +1.8 [0.8, 2.7] |
+| Table 16 GPBoost (five hubs) | 38.6 | 38.6 |
+| Table 20 Taichung random 12-month probe | +8.0% | +7.6% |
+| Table 21 spatial baselines | Same table | Differences mostly within ±0.02 R² |
+| Table 23 random nominal/deflated R² | 0.913 / 0.911 | 0.913 / 0.911 |
 
-## 主要差異
-1. **18 站區全期 LOSAO（Table 5、7、9、13、17、23、24）**：站層平均 MAPE 36.8%（稿件 34.1%）、平均 R² −0.80（−0.50）、pooled R² 0.08（0.29）。差異幾乎全部來自 **Taipei**：重現的偏誤為 −68%（稿件 −31.5%）。其餘 17 區偏誤與稿件相差多在 4 個百分點內；失效數仍為修訂準則 16/18、舊準則 9/18。測試顯示 Taipei 的結果取決於 LightGBM 對未見類別（city/district/station）的分流：拿掉站點識別碼（F1）時偏誤變 +19%，改成整數編碼時也是 +19%，兩者都不是 −31.5%。稿件原始管線的類別編碼方式需再確認。
-2. **LOSAO + future 未校準 MAPE**：33.9%（稿件 32.0%），原因同上（Taipei、Nangang）。連帶使 Table 14 的「變化量」與 Table 19「Never」列變大，但校準後的數值幾乎相同。
-3. **Table 19**：重現時事後失效為 13/18（稿件 14/18）；τ = 20% 時誤報 3 區（Taichung、Kaohsiung、Yilan，稿件為 2 區）。最小誤判切點與 15–25% 區間的論證仍成立。空模型 95 百分位為 16.9%（稿件 14.7%）。
-4. **California（Table 10）**：k-means 分區的結果依版本與隨機種子而不同，各項數值有差異（例如 F0 含所得：LORO pooled R² 0.570，稿件 0.650），但「random CV 高估、區域層級偏誤大、WR30 改善」的方向一致。
-5. **MGWR（Table 22）**：10 次抽樣的截距帶寬中位數 41 [32–135]（稿件 38 [35–63]）、in-sample R² 0.863 [0.821–0.876]（稿件 0.872）。距離帶寬的範圍較寬（35–1526）；帶寬接近全域的抽樣，其顯著比例會落在 0% 或 100%。Banqiao、Taichung 的距離係數仍以負值為主，Zuoying 不顯著，與稿件結論一致，但各 hub 的數值與稿件不同。
-6. **Taitung、Keelung 參考點**：程式用台鐵站座標修正。Keelung 的距離梯度符號與稿件不同（−3.8 vs +7.5，兩者皆不顯著）；5 km 門檻的樣本為 179,098 筆（稿件 179,136）。
-7. **Table 4/6/21 的「原始管線」**（n = 70,002）無法取得，一律以重實作管線（n = 70,016）計算。
+## Main Differences
+1. **18-station-area full-period LOSAO (Tables 5, 7, 9, 13, 17, 23, 24)**: station-level mean MAPE 36.8% (manuscript 34.1%), mean R² −0.80 (−0.50), pooled R² 0.08 (0.29). Almost all of the difference comes from **Taipei**: the reproduced bias is −68% (manuscript −31.5%). For the other 17 areas, the bias differs from the manuscript by mostly within 4 percentage points; the number of failures is still 16/18 under the revised criteria and 9/18 under the original criteria. Tests show that the Taipei result depends on how LightGBM routes unseen categories (city/district/station): removing the station identifier (F1) changes the bias to +19%, and switching to integer encoding also gives +19%; neither is −31.5%. The category encoding used in the manuscript's original pipeline needs to be confirmed.
+2. **LOSAO + future uncalibrated MAPE**: 33.9% (manuscript 32.0%), for the same reason as above (Taipei, Nangang). This also enlarges the "change" values in Table 14 and the "Never" row of Table 19, but the calibrated values are almost identical.
+3. **Table 19**: in the reproduction, ex-post failures are 13/18 (manuscript 14/18); at τ = 20%, there are 3 false alarms (Taichung, Kaohsiung, Yilan; the manuscript has 2). The arguments for the minimum-misclassification cutoff and the 15–25% range still hold. The 95th percentile of the null model is 16.9% (manuscript 14.7%).
+4. **California (Table 10)**: the k-means regionalization varies with software version and random seed, so the individual values differ (e.g., F0 with income: LORO pooled R² 0.570 vs. 0.650 in the manuscript), but the direction — "random CV overestimates, region-level bias is large, WR30 improves" — is consistent.
+5. **MGWR (Table 22)**: across 10 draws, the median intercept bandwidth is 41 [32–135] (manuscript 38 [35–63]) and the in-sample R² is 0.863 [0.821–0.876] (manuscript 0.872). The range of the distance bandwidth is wider (35–1526); for draws whose bandwidth approaches global, the share of significant coefficients falls at 0% or 100%. The distance coefficients for Banqiao and Taichung are still predominantly negative and Zuoying is not significant, consistent with the manuscript's conclusions, but the values for each hub differ from the manuscript.
+6. **Taitung and Keelung reference points**: the code corrects these using the TRA station coordinates. The sign of Keelung's distance gradient differs from the manuscript (−3.8 vs. +7.5; neither is significant); the sample under the 5 km threshold is 179,098 records (manuscript 179,136).
+7. **The "original pipeline" in Tables 4/6/21** (n = 70,002) is unavailable, so all values are computed with the re-implemented pipeline (n = 70,016).
 
-## 實作上的選擇（稿件未明確規定之處）
-- 兩個種子取「預測平均」後再算指標。
-- Floor 欄位為多樓層（如 "6,7"）時取最低樓層。
-- AOA 的最近鄰搜尋使用 40,000 筆訓練點的隨機子樣本（為了計算量）。
-- 平減指數：排除 2012 年板橋交易；每季少於 200 筆者內插；三季移動平均；基期 2025Q4。
+8. **Table S16 (Supplementary Materials)**: the F0 − commercial density, F1, and F2 columns are identical to this archive (18-station-area mean R²/MAPE: −1.00/37.9%, −0.89/37.5%, −2.72/57.1%); the corresponding values in manuscript Table 7 are −0.74/36.2%, −0.92/37.5%, −2.76/57.5%. The F0 column uses the values from manuscript Table 9 (original pipeline); this archive's F0 is −0.80/36.8%, and the difference is the same as in item 1 (Taipei).
+9. **Table S15 (Supplementary Materials)**: the reference point coordinates and the TWD97 conversion (EPSG:3826) are identical to this archive.
+
+## Implementation Choices (where the manuscript does not specify)
+- Metrics are computed after averaging the predictions of the two seeds.
+- When the Floor field contains multiple floors (e.g., "6,7"), the lowest floor is used.
+- The nearest-neighbour search for AOA uses a random subsample of 40,000 training points (to limit computation).
+- Deflator: Banqiao transactions from 2012 are excluded; quarters with fewer than 200 transactions are interpolated; three-quarter moving average; base period 2025Q4.

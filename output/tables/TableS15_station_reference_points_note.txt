@@ -1,0 +1,1 @@
+Distances to the station (Section 3.2, Tables S2 and S3) are measured from these points. The reference point is the TRA station, except for the five areas measured from the HSR station (the co-located TRA station is given in brackets). TWD97, Taiwan Datum 1997 / TM2 zone 121 (EPSG:3826).
